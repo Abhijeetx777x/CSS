@@ -1,0 +1,104 @@
+/* body{
+    text-align: center;
+}
+div{
+    height: 100px;
+    width: 50px;
+    display: inline-block;
+    border:2px solid black;
+}
+#container{
+    width: 800px;
+    height: 400px;
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    align-items: center;
+    align-content:center;
+}
+#box1{
+    background-color: darkblue;
+    flex-grow: 5;
+}
+#box2{
+    background-color: blue;
+    height: 200px;
+    align-self: flex-start;
+    flex-grow: 3;
+}
+#box3{
+    background-color: darkcyan;
+    height: 75px;
+}
+#box4{
+    background-color: cyan;
+}
+#box5{
+    background-color:aquamarine;
+} */
+/* a{
+    text-decoration: none;
+    color: #f08804;
+    background-color: solid rgb(17, 14, 14);
+}
+.navbar{
+    background-color: black;
+    color: #f08804;
+    display: flex;
+    justify-content:space-evenly;
+}
+li{
+    list-style-type:none;
+    display: inline;
+}
+.outer{
+    height: 400px;
+    width: 400px;
+    background-color: black;
+    border:2px solid #f08804;
+    display: flex;
+    justify-content: center;
+}
+.inner{
+    height: 200px;
+    width: 200px;
+    background-color: #f08804;
+    align-self: center;
+} */
+
+div{
+    height:50px;
+    width:50px;
+    background-color:orange;
+}
+@media(max-width:300px){
+    div{
+        background-color:green  ;
+    }
+}
+@media (min-width:300px) and (max-width:400px){
+    div{
+        background-color:aqua;
+    }
+}
+@media (min-width:400px) and (max-width:600px){
+    div{
+        background-color:black;
+    }
+}
+@media (min-width:600px){
+    div{
+        background-color:blueviolet;
+    }
+}
+/* @media(width:600px){
+    div{
+        background-color: white;
+    }
+} */
+/* @media (min-width:200px) and (max-width:300px){
+    div{
+        background-color:aqua;
+    }
+} */
